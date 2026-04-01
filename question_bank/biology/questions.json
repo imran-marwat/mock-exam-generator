@@ -1,0 +1,410 @@
+[
+  {
+    "question": "What is the function of the mitochondria in a cell?",
+    "answer": "The mitochondria is the site of aerobic respiration, producing ATP (energy) for the cell.",
+    "grade": "GCSE",
+    "topic": "Cell Biology",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Name the four bases found in DNA and state which bases pair together.",
+    "answer": "Adenine (A), Thymine (T), Cytosine (C), Guanine (G). A pairs with T, and C pairs with G.",
+    "grade": "GCSE",
+    "topic": "DNA and Genetics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the process of osmosis.",
+    "answer": "Osmosis is the movement of water molecules from a region of higher water potential to a region of lower water potential across a partially permeable membrane.",
+    "grade": "GCSE",
+    "topic": "Transport in Cells",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "What is the role of chlorophyll in photosynthesis?",
+    "answer": "Chlorophyll absorbs light energy (mainly red and blue wavelengths) and converts it into chemical energy used to drive the photosynthesis reactions.",
+    "grade": "GCSE",
+    "topic": "Photosynthesis",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "State the word equation for aerobic respiration.",
+    "answer": "Glucose + Oxygen → Carbon dioxide + Water (+ Energy)",
+    "grade": "GCSE",
+    "topic": "Respiration",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "What is the difference between mitosis and meiosis?",
+    "answer": "Mitosis produces two genetically identical diploid daughter cells used for growth and repair. Meiosis produces four genetically unique haploid daughter cells used in sexual reproduction.",
+    "grade": "GCSE",
+    "topic": "Cell Division",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Explain what is meant by a 'reflex arc' and give an example.",
+    "answer": "A reflex arc is a rapid, automatic nervous response that does not involve conscious thought. It follows the pathway: stimulus → receptor → sensory neuron → relay neuron (in spinal cord) → motor neuron → effector → response. Example: withdrawing a hand from a hot surface.",
+    "grade": "GCSE",
+    "topic": "Nervous System",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Define the term 'allele'.",
+    "answer": "An allele is an alternative form of a gene found at the same locus on a homologous chromosome.",
+    "grade": "GCSE",
+    "topic": "Genetics",
+    "institution": "CIE",
+    "country": "PK"
+  },
+  {
+    "question": "What adaptations do red blood cells have that make them suited to carrying oxygen?",
+    "answer": "Biconcave disc shape increases surface area; no nucleus, maximising space for haemoglobin; small and flexible to pass through capillaries; contain haemoglobin which binds to oxygen.",
+    "grade": "GCSE",
+    "topic": "Circulatory System",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the lock and key model of enzyme action.",
+    "answer": "The substrate has a complementary shape to the enzyme's active site (the 'lock'). The substrate (the 'key') fits into the active site to form an enzyme-substrate complex, lowering the activation energy of the reaction.",
+    "grade": "GCSE",
+    "topic": "Enzymes",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Name the three types of blood vessels and describe their functions.",
+    "answer": "Arteries carry oxygenated blood away from the heart under high pressure. Veins carry deoxygenated blood back to the heart under low pressure (with valves to prevent backflow). Capillaries are the sites of exchange of materials between the blood and tissues.",
+    "grade": "GCSE",
+    "topic": "Circulatory System",
+    "institution": "CIE",
+    "country": "DE"
+  },
+  {
+    "question": "A plant is placed in a solution with a lower water potential than its cell contents. Predict and explain what will happen.",
+    "answer": "Water will leave the plant cells by osmosis, moving from higher water potential (inside the cell) to lower water potential (the surrounding solution). The cells will become plasmolysed — the cell membrane will pull away from the cell wall.",
+    "grade": "GCSE",
+    "topic": "Transport in Cells",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the fluid mosaic model of membrane structure.",
+    "answer": "The membrane consists of a phospholipid bilayer with hydrophilic heads facing outwards and hydrophobic tails facing inwards. Proteins are embedded throughout (integral) or on the surface (peripheral) of the bilayer. The components move laterally, giving the membrane its fluid nature. Cholesterol regulates fluidity.",
+    "grade": "A-Level",
+    "topic": "Cell Membranes",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Explain the role of ATP in cells.",
+    "answer": "ATP (adenosine triphosphate) is the universal energy currency of the cell. It is synthesised during respiration and releases energy when hydrolysed to ADP and inorganic phosphate (Pi) by ATPase. This energy drives endergonic processes such as active transport, biosynthesis, and muscle contraction.",
+    "grade": "A-Level",
+    "topic": "Respiration",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Compare and contrast the light-dependent and light-independent reactions of photosynthesis.",
+    "answer": "Light-dependent reactions occur in the thylakoid membranes; they use light to split water (photolysis), producing ATP, NADPH, and O₂. Light-independent reactions (Calvin cycle) occur in the stroma; they use ATP and NADPH to fix CO₂ into G3P and ultimately glucose. The light-independent stage does not directly require light but depends on the products of the light-dependent stage.",
+    "grade": "A-Level",
+    "topic": "Photosynthesis",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "What is the Hardy-Weinberg principle and what assumptions does it rely on?",
+    "answer": "The Hardy-Weinberg principle states that allele and genotype frequencies in a population remain constant generation to generation in the absence of evolutionary influences. Assumptions: large population, random mating, no mutations, no natural selection, no migration (no gene flow).",
+    "grade": "A-Level",
+    "topic": "Evolution and Population Genetics",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Explain how an action potential is generated and propagated along a myelinated neuron.",
+    "answer": "At rest, the neuron is polarised (~-70 mV). A stimulus causes Na⁺ channels to open, depolarising the membrane to ~+40 mV. This triggers voltage-gated Na⁺ channels along the axon to open in sequence. K⁺ channels then open, repolarising the membrane. In myelinated neurons, the action potential jumps between Nodes of Ranvier (saltatory conduction), greatly increasing speed.",
+    "grade": "A-Level",
+    "topic": "Nervous System",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the process of DNA replication and explain why it is described as semi-conservative.",
+    "answer": "Helicase unwinds and unzips the double helix by breaking hydrogen bonds. Each strand acts as a template. DNA polymerase adds complementary nucleotides in the 5'→3' direction. Primase lays an RNA primer. DNA ligase joins Okazaki fragments on the lagging strand. It is semi-conservative because each new molecule retains one original (parental) strand and one newly synthesised strand.",
+    "grade": "A-Level",
+    "topic": "DNA and Genetics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Explain the mechanism of negative feedback in the control of blood glucose concentration.",
+    "answer": "When blood glucose rises (e.g., after a meal), beta cells in the islets of Langerhans detect this and secrete insulin. Insulin promotes uptake of glucose by cells and conversion of glucose to glycogen (glycogenesis) in the liver. When blood glucose falls below the set point, alpha cells secrete glucagon, which stimulates glycogenolysis (glycogen → glucose) and gluconeogenesis in the liver, restoring glucose levels.",
+    "grade": "A-Level",
+    "topic": "Homeostasis",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the structure and function of collagen.",
+    "answer": "Collagen is a fibrous structural protein. Three polypeptide chains (each in a left-handed helix) are wound together to form a right-handed triple helix, stabilised by hydrogen bonds. The chains are rich in glycine, proline, and hydroxyproline. This structure gives collagen high tensile strength, making it ideal for tendons, skin, cartilage, and bone.",
+    "grade": "A-Level",
+    "topic": "Proteins and Biological Molecules",
+    "institution": "CIE",
+    "country": "GB"
+  },
+  {
+    "question": "What is the difference between Type I and Type II diabetes? How is each managed?",
+    "answer": "Type I diabetes is an autoimmune condition where the immune system destroys pancreatic beta cells, so no insulin is produced. Managed with insulin injections. Type II diabetes is characterised by insulin resistance (cells do not respond effectively to insulin) and/or insufficient insulin secretion, typically linked to lifestyle factors. Managed with diet, exercise, and oral medications (e.g., metformin); insulin may be required in later stages.",
+    "grade": "A-Level",
+    "topic": "Homeostasis",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Explain the concept of allopatric speciation with an example.",
+    "answer": "Allopatric speciation occurs when a population is divided by a geographical barrier (e.g., a mountain range, river, or ocean), preventing gene flow. Each isolated sub-population experiences different selective pressures and mutations, leading to genetic divergence. Over time the populations become so genetically distinct they can no longer interbreed if reunited, forming new species. Example: Galápagos finches isolated on different islands evolved different beak morphologies.",
+    "grade": "A-Level",
+    "topic": "Evolution",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Outline the sequence of events at a cholinergic synapse.",
+    "answer": "An action potential arrives at the presynaptic terminal, causing voltage-gated Ca²⁺ channels to open. Ca²⁺ influx triggers exocytosis of synaptic vesicles containing acetylcholine (ACh) into the synaptic cleft. ACh binds to nicotinic receptors on the postsynaptic membrane, opening Na⁺ channels and generating an EPSP. Acetylcholinesterase hydrolyses ACh into choline and acetate, terminating the signal. Choline is reabsorbed and resynthesised into ACh.",
+    "grade": "A-Level",
+    "topic": "Nervous System",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "A scientist observes that a mutation in a gene results in a non-functional enzyme. Explain, at the molecular level, how a point mutation could cause this.",
+    "answer": "A point mutation (substitution) changes a single base in the DNA sequence, altering the codon. If it results in a different amino acid (missense mutation), the primary structure of the protein changes. This may alter the tertiary structure (due to different R-group interactions such as hydrogen bonds, ionic bonds, or disulfide bridges), changing the shape of the active site. The substrate can no longer bind, so the enzyme is non-functional.",
+    "grade": "A-Level",
+    "topic": "DNA and Genetics",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Describe how the structure of the small intestine is adapted for efficient absorption of nutrients.",
+    "answer": "The inner surface has large folds (plicae circulares), covered in finger-like villi, which are further covered in microvilli (brush border) — massively increasing surface area. Each villus has a rich blood capillary network (for glucose and amino acids) and a lacteal (for fatty acids and glycerol). The epithelial cells are thin (short diffusion distance) and contain many mitochondria (for active transport). Peristalsis maintains a concentration gradient.",
+    "grade": "A-Level",
+    "topic": "Digestion and Nutrition",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Explain what is meant by the term 'gene expression' and outline the two main stages.",
+    "answer": "Gene expression is the process by which the information encoded in a gene is used to synthesise a functional gene product (typically a protein). Stage 1 — Transcription: the DNA template strand is used by RNA polymerase to synthesise a complementary mRNA strand in the nucleus. Stage 2 — Translation: the mRNA travels to ribosomes where tRNA molecules bring specific amino acids, assembling a polypeptide chain according to the codon sequence.",
+    "grade": "A-Level",
+    "topic": "DNA and Genetics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "State the products of digestion of proteins, carbohydrates, and lipids, and name one enzyme responsible for each.",
+    "answer": "Proteins → amino acids (protease, e.g. pepsin). Carbohydrates → glucose/monosaccharides (amylase). Lipids → fatty acids + glycerol (lipase).",
+    "grade": "GCSE",
+    "topic": "Digestion and Nutrition",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Explain how transpiration occurs in a plant and identify two factors that increase the rate of transpiration.",
+    "answer": "Water evaporates from the mesophyll cells inside leaves and diffuses out through the stomata into the air (a concentration gradient is maintained). Two factors that increase the rate: higher temperature (increases evaporation) and increased wind speed (removes water vapour, steepening the gradient).",
+    "grade": "GCSE",
+    "topic": "Plant Transport",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "A food chain is: grass → rabbit → fox. Only 10% of energy is transferred between each trophic level. If grass contains 50,000 kJ of energy, how much energy is available to the fox?",
+    "answer": "500 kJ (50,000 × 0.1 × 0.1)",
+    "grade": "GCSE",
+    "topic": "Ecology and Energy Transfer",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Explain how vaccines protect an individual against future infections.",
+    "answer": "A vaccine introduces a weakened, dead, or partial form of a pathogen. The immune system responds by producing antibodies and memory B cells. If the individual is later exposed to the real pathogen, the memory cells mount a rapid secondary immune response, producing large quantities of antibodies quickly before symptoms develop.",
+    "grade": "GCSE",
+    "topic": "Immunity and Disease",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "A pea plant that is homozygous dominant for round seeds (RR) is crossed with a plant that is homozygous recessive for wrinkled seeds (rr). What are the expected phenotypes of the F1 and F2 generations?",
+    "answer": "F1: all round seeds (Rr). F2: 75% round (RR or Rr) : 25% wrinkled (rr).",
+    "grade": "GCSE",
+    "topic": "Genetics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "What is the role of ADH (antidiuretic hormone) in regulating water balance?",
+    "answer": "ADH is released by the pituitary gland when blood water potential is too low (e.g. dehydration). It increases the permeability of the collecting duct in the kidney, allowing more water to be reabsorbed back into the blood by osmosis. This results in the production of smaller volumes of more concentrated urine.",
+    "grade": "GCSE",
+    "topic": "Homeostasis",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the role of decomposers in an ecosystem.",
+    "answer": "Decomposers (bacteria and fungi) break down dead organic matter and excretory products into simpler inorganic molecules (e.g. nitrates, CO₂) by secreting extracellular enzymes. This releases mineral ions back into the soil and CO₂ into the atmosphere, making nutrients available for plants and completing nutrient cycles.",
+    "grade": "GCSE",
+    "topic": "Ecology",
+    "institution": "CIE",
+    "country": "DE"
+  },
+  {
+    "question": "Outline how carbon is cycled between the atmosphere and living organisms.",
+    "answer": "Plants absorb CO₂ from the atmosphere during photosynthesis, fixing carbon into organic molecules. Carbon passes through the food chain via feeding. Respiration by all organisms releases CO₂ back to the atmosphere. Decomposers also respire dead matter, returning carbon to the atmosphere. Combustion of fossil fuels releases stored carbon.",
+    "grade": "GCSE",
+    "topic": "Ecology",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "What is auxin and how does it cause phototropism in plants?",
+    "answer": "Auxin is a plant hormone produced in the shoot tip. In response to unilateral light, auxin moves to the shaded side of the shoot. Higher auxin concentration on the shaded side stimulates greater cell elongation there, causing the shoot to bend towards the light source.",
+    "grade": "GCSE",
+    "topic": "Plant Hormones",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Describe how the body responds to an increase in core body temperature.",
+    "answer": "The hypothalamus (thermoregulatory centre) detects the rise. Effector responses include: vasodilation of skin arterioles (increases heat loss by radiation), increased sweating (heat lost by evaporation), and erector muscles relax (hairs lie flat, less insulating air trapped). These mechanisms lower body temperature back to the set point (~37°C).",
+    "grade": "GCSE",
+    "topic": "Homeostasis",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "What are stem cells and why are they of interest to medical science?",
+    "answer": "Stem cells are undifferentiated cells capable of dividing and differentiating into specialised cell types. They are of medical interest because they could potentially be used to replace damaged or diseased tissue (e.g. replacing motor neurons in spinal injuries, or producing insulin-secreting cells for diabetics). Embryonic stem cells are pluripotent; adult stem cells are more limited in differentiation potential.",
+    "grade": "GCSE",
+    "topic": "Cell Biology",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Distinguish between selective breeding and genetic engineering as methods of producing organisms with desired traits.",
+    "answer": "Selective breeding involves choosing organisms with desired characteristics and breeding them over several generations, relying on natural variation. Genetic engineering involves directly inserting a specific gene from one organism into the genome of another using molecular tools (restriction enzymes, vectors), producing a transgenic organism. Genetic engineering is faster, more precise, and can introduce traits across species.",
+    "grade": "GCSE",
+    "topic": "Genetics and Biotechnology",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Describe the Benedict's test for reducing sugars and state what a positive result looks like.",
+    "answer": "A food sample is dissolved in water and heated with Benedict's reagent (blue). If reducing sugars (e.g. glucose) are present, the solution changes colour from blue through green and yellow to a brick-red precipitate. The greater the concentration of reducing sugar, the more orange/red the colour.",
+    "grade": "GCSE",
+    "topic": "Biological Molecules",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the stages of the Krebs cycle and state its major products per turn.",
+    "answer": "Acetyl CoA (2C) combines with oxaloacetate (4C) to form citrate (6C). Through a series of oxidation/decarboxylation reactions, CO₂ is released, NAD and FAD are reduced (forming NADH and FADH₂), and ATP is produced by substrate-level phosphorylation. Oxaloacetate is regenerated. Per turn: 2CO₂, 3NADH, 1FADH₂, 1ATP.",
+    "grade": "A-Level",
+    "topic": "Respiration",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Explain how ATP is synthesised via oxidative phosphorylation in the electron transport chain.",
+    "answer": "NADH and FADH₂ donate electrons to the electron transport chain in the inner mitochondrial membrane. Electrons pass through a series of carrier proteins, releasing energy used to pump H⁺ ions from the matrix into the intermembrane space (chemiosmosis), creating an electrochemical gradient. H⁺ ions flow back through ATP synthase (chemiosmotic gradient), driving the rotation of ATP synthase and phosphorylation of ADP to ATP. O₂ acts as the final electron acceptor, forming water.",
+    "grade": "A-Level",
+    "topic": "Respiration",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Compare the genetic outcomes of meiosis I and meiosis II.",
+    "answer": "Meiosis I is the reductive division: homologous chromosome pairs separate, halving the chromosome number from diploid to haploid. Crossing over in prophase I generates genetic variation. Meiosis II is similar to mitosis: sister chromatids separate. The result is four haploid cells, each genetically unique due to crossing over and independent assortment.",
+    "grade": "A-Level",
+    "topic": "Cell Division",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "State four properties of the genetic code.",
+    "answer": "1) Triplet: three bases (a codon) code for one amino acid. 2) Degenerate: most amino acids are coded for by more than one codon. 3) Non-overlapping: each base is read as part of only one codon. 4) Universal: the same codons code for the same amino acids in almost all organisms.",
+    "grade": "A-Level",
+    "topic": "DNA and Genetics",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Explain how monoclonal antibodies are produced and give one therapeutic application.",
+    "answer": "A mouse is immunised with a specific antigen, and B lymphocytes producing the desired antibody are harvested. These are fused with myeloma (cancer) cells to create hybridoma cells, which are both immortal and antibody-secreting. Hybridomas are cloned and cultured to produce large quantities of identical monoclonal antibodies. Application example: targeted cancer therapy (e.g. trastuzumab/Herceptin targets HER2 receptors on breast cancer cells) or pregnancy testing.",
+    "grade": "A-Level",
+    "topic": "Immunity and Biotechnology",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the processes of ultrafiltration and selective reabsorption in the kidney nephron.",
+    "answer": "Ultrafiltration: high hydrostatic pressure in the glomerular capillaries forces small molecules (water, glucose, urea, ions) through the basement membrane and podocyte slits into the Bowman's capsule, forming glomerular filtrate. Selective reabsorption: as filtrate passes along the proximal convoluted tubule, glucose and amino acids are actively transported back into the blood; water is reabsorbed by osmosis. The loop of Henle creates an osmotic gradient allowing further water reabsorption in the collecting duct.",
+    "grade": "A-Level",
+    "topic": "Excretion and Osmoregulation",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Describe the process of primary and secondary ecological succession, ending with a climax community.",
+    "answer": "Primary succession begins on bare, lifeless substrate (e.g. bare rock). Pioneer species (e.g. lichens) colonise first, breaking down rock and adding organic matter. Soil gradually forms, allowing more complex plants (mosses, grasses, shrubs) to establish. Each community modifies the environment, facilitating colonisation by new species (facilitation). Eventually a stable climax community develops (e.g. oak woodland in the UK) that is self-sustaining. Secondary succession occurs on land where soil already exists (e.g. after a fire); it proceeds faster as nutrients are already present.",
+    "grade": "A-Level",
+    "topic": "Ecology",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Explain the concept of immunological memory and why a secondary immune response is faster and stronger than the primary response.",
+    "answer": "During the primary response, B cells differentiate into plasma cells (which secrete antibodies) and long-lived memory B cells. Memory B cells persist in the body and carry receptors specific to the original antigen. On re-exposure (secondary response), memory B cells rapidly proliferate and differentiate into large numbers of plasma cells within days rather than weeks, producing a much higher titre of antibodies. Similarly, memory T cells mediate a faster cell-mediated response.",
+    "grade": "A-Level",
+    "topic": "Immunity and Disease",
+    "institution": "CIE",
+    "country": "GB"
+  },
+  {
+    "question": "Outline the key steps of the polymerase chain reaction (PCR) and explain its purpose.",
+    "answer": "PCR amplifies a specific DNA sequence in vitro. Steps: 1) Denaturation (~95°C): heat breaks hydrogen bonds between DNA strands. 2) Annealing (~55°C): primers bind to complementary sequences flanking the target region. 3) Extension (~72°C): Taq polymerase extends the primers, synthesising new DNA strands. Repeated cycling exponentially amplifies the target sequence. Used in forensics, medical diagnostics, and research.",
+    "grade": "A-Level",
+    "topic": "Biotechnology",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Describe how gel electrophoresis separates DNA fragments and how it can be used in genetic fingerprinting.",
+    "answer": "DNA is cut with restriction enzymes and loaded into wells in an agarose gel. An electric current is applied; DNA fragments (negatively charged) migrate towards the positive electrode. Smaller fragments travel further. After staining, bands form a pattern unique to an individual. In genetic fingerprinting, the pattern (DNA profile) from a crime scene sample is compared to a suspect's DNA profile to establish presence or exclusion.",
+    "grade": "A-Level",
+    "topic": "Biotechnology",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Explain how the lac operon regulates gene expression in E. coli in the presence and absence of lactose.",
+    "answer": "Without lactose: the repressor protein (coded by the regulator gene) binds to the operator region, blocking RNA polymerase from transcribing the structural genes (lacZ, lacY, lacA), so no lactase is produced. With lactose: allolactose (a lactose isomer) acts as an inducer and binds to the repressor, causing a conformational change that prevents it binding to the operator. RNA polymerase can then transcribe the structural genes, producing β-galactosidase and permease to metabolise lactose.",
+    "grade": "A-Level",
+    "topic": "Gene Regulation",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "In an experiment on fruit fly inheritance, 200 offspring are produced: 110 red-eyed and 90 white-eyed, instead of the expected 3:1 ratio (150:50). Use the chi-squared test to determine whether the deviation is significant.",
+    "answer": "χ² = Σ[(O - E)²/E] = [(110-150)²/150] + [(90-50)²/50] = [1600/150] + [1600/50] = 10.67 + 32 = 42.67. Degrees of freedom = 1. Critical value at p = 0.05 is 3.84. Since 42.67 >> 3.84, we reject the null hypothesis; the deviation is statistically significant and not due to chance.",
+    "grade": "A-Level",
+    "topic": "Genetics",
+    "institution": "CIE",
+    "country": "SG"
+  }
+]

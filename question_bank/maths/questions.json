@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Solve for x: 3x + 7 = 22",
+    "answer": "x = 5",
+    "grade": "GCSE",
+    "topic": "Linear Equations",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Factorise fully: 6x² + 9x",
+    "answer": "3x(2x + 3)",
+    "grade": "GCSE",
+    "topic": "Factorisation",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "A rectangle has a length of (2x + 3) cm and a width of (x - 1) cm. Write an expression for the area and expand fully.",
+    "answer": "2x² + x - 3",
+    "grade": "GCSE",
+    "topic": "Expanding Brackets",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Calculate the gradient of the straight line passing through the points (1, 4) and (5, 12).",
+    "answer": "2",
+    "grade": "GCSE",
+    "topic": "Straight Line Graphs",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Solve the simultaneous equations: 2x + y = 7 and x - y = 2.",
+    "answer": "x = 3, y = 1",
+    "grade": "GCSE",
+    "topic": "Simultaneous Equations",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "A bag contains 3 red, 5 blue, and 2 green balls. What is the probability of picking a blue ball at random?",
+    "answer": "1/2",
+    "grade": "GCSE",
+    "topic": "Probability",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Find the nth term of the arithmetic sequence: 4, 7, 10, 13, ...",
+    "answer": "3n + 1",
+    "grade": "GCSE",
+    "topic": "Sequences",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "A right-angled triangle has legs of length 5 cm and 12 cm. Find the length of the hypotenuse.",
+    "answer": "13 cm",
+    "grade": "GCSE",
+    "topic": "Pythagoras' Theorem",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Express 0.36 as a fraction in its simplest form.",
+    "answer": "9/25",
+    "grade": "GCSE",
+    "topic": "Fractions and Decimals",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Write 4500 in standard form.",
+    "answer": "4.5 × 10³",
+    "grade": "GCSE",
+    "topic": "Standard Form",
+    "institution": "CIE",
+    "country": "PK"
+  },
+  {
+    "question": "Find the value of x if the exterior angle of a regular polygon is 40°. How many sides does the polygon have?",
+    "answer": "9 sides",
+    "grade": "GCSE",
+    "topic": "Angles and Polygons",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "A car travels 240 km in 3 hours. Calculate its average speed in km/h.",
+    "answer": "80 km/h",
+    "grade": "GCSE",
+    "topic": "Speed, Distance and Time",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Differentiate f(x) = 4x³ - 5x² + 2x - 7 with respect to x.",
+    "answer": "f'(x) = 12x² - 10x + 2",
+    "grade": "A-Level",
+    "topic": "Differentiation",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Find the integral of f(x) = 6x² - 4x + 3 with respect to x.",
+    "answer": "2x³ - 2x² + 3x + C",
+    "grade": "A-Level",
+    "topic": "Integration",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Solve the equation 2sin(x) = 1 for 0° ≤ x ≤ 360°.",
+    "answer": "x = 30° and x = 150°",
+    "grade": "A-Level",
+    "topic": "Trigonometric Equations",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Given that log₂(x) + log₂(x - 6) = 4, find x.",
+    "answer": "x = 8",
+    "grade": "A-Level",
+    "topic": "Logarithms",
+    "institution": "CIE",
+    "country": "GB"
+  },
+  {
+    "question": "A geometric sequence has first term 3 and common ratio 2. Find the sum of the first 8 terms.",
+    "answer": "765",
+    "grade": "A-Level",
+    "topic": "Sequences and Series",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Find the equation of the tangent to the curve y = x² - 3x + 4 at the point where x = 2.",
+    "answer": "y = x - 2",
+    "grade": "A-Level",
+    "topic": "Differentiation",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Use the binomial theorem to expand (1 + 2x)⁴ up to and including the x² term.",
+    "answer": "1 + 8x + 24x²",
+    "grade": "A-Level",
+    "topic": "Binomial Theorem",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Given vectors a = (2, -1, 3) and b = (1, 4, -2), calculate the dot product a · b.",
+    "answer": "-8",
+    "grade": "A-Level",
+    "topic": "Vectors",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "A particle moves such that its velocity at time t is v(t) = 3t² - 6t. Find the displacement between t = 1 and t = 3.",
+    "answer": "8 metres",
+    "grade": "A-Level",
+    "topic": "Kinematics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Show that the series ∑ (1/2)ⁿ for n = 1 to ∞ is convergent and find its sum.",
+    "answer": "Sum = 1 (converges because |r| = 1/2 < 1; S∞ = a/(1-r) = (1/2)/(1/2) = 1)",
+    "grade": "A-Level",
+    "topic": "Sequences and Series",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Solve the differential equation dy/dx = 2xy, given that y = 1 when x = 0.",
+    "answer": "y = e^(x²)",
+    "grade": "A-Level",
+    "topic": "Differential Equations",
+    "institution": "CIE",
+    "country": "DE"
+  },
+  {
+    "question": "Find all values of θ in [0, 2π] satisfying tan²(θ) = 3.",
+    "answer": "θ = π/3, 2π/3, 4π/3, 5π/3",
+    "grade": "A-Level",
+    "topic": "Trigonometric Equations",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "The random variable X ~ N(50, 16). Find P(X > 54).",
+    "answer": "P(X > 54) ≈ 0.1587",
+    "grade": "A-Level",
+    "topic": "Statistics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "A jacket costs £80. It is reduced by 35% in a sale. What is the sale price?",
+    "answer": "£52",
+    "grade": "GCSE",
+    "topic": "Percentages",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Divide £360 between Alice and Bob in the ratio 5:4.",
+    "answer": "Alice receives £200, Bob receives £160.",
+    "grade": "GCSE",
+    "topic": "Ratio and Proportion",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Calculate the area of a circle with radius 7 cm. Give your answer in terms of π.",
+    "answer": "49π cm²",
+    "grade": "GCSE",
+    "topic": "Circles",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "A cylinder has radius 3 cm and height 10 cm. Calculate its volume. Give your answer to 3 significant figures.",
+    "answer": "282.74... ≈ 283 cm³",
+    "grade": "GCSE",
+    "topic": "Volume and Surface Area",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Two parallel lines are cut by a transversal. One co-interior angle is 65°. What is the other co-interior angle?",
+    "answer": "115° (co-interior angles sum to 180°)",
+    "grade": "GCSE",
+    "topic": "Angles and Geometry",
+    "institution": "CIE",
+    "country": "PK"
+  },
+  {
+    "question": "Solve by factorising: x² - 5x + 6 = 0.",
+    "answer": "x = 2 or x = 3",
+    "grade": "GCSE",
+    "topic": "Quadratic Equations",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "The following data set shows the number of goals scored per match: 1, 2, 2, 3, 3, 3, 4, 5, 6, 7. Calculate the interquartile range (IQR).",
+    "answer": "Q1 = 2, Q3 = 5, IQR = 3",
+    "grade": "GCSE",
+    "topic": "Statistics",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Describe what a negative correlation on a scatter graph means and give a real-world example.",
+    "answer": "A negative correlation means that as one variable increases, the other decreases. Example: as temperature rises, the number of hot drinks sold decreases.",
+    "grade": "GCSE",
+    "topic": "Statistics",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Simplify: (x³)⁴ ÷ x⁵",
+    "answer": "x⁷",
+    "grade": "GCSE",
+    "topic": "Indices",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "£2000 is invested at a compound interest rate of 3% per annum. How much is it worth after 4 years? Give your answer to the nearest penny.",
+    "answer": "£2000 × (1.03)⁴ = £2251.02",
+    "grade": "GCSE",
+    "topic": "Compound Interest",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "y is inversely proportional to x. When x = 4, y = 9. Find y when x = 6.",
+    "answer": "y = 6",
+    "grade": "GCSE",
+    "topic": "Ratio and Proportion",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Triangle ABC has vertices A(1, 2), B(4, 2), and C(4, 6). Describe fully the single transformation that maps triangle ABC onto a triangle with vertices A'(-1, 2), B'(-4, 2), and C'(-4, 6).",
+    "answer": "Reflection in the y-axis (the line x = 0).",
+    "grade": "GCSE",
+    "topic": "Transformations",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Convert 5.6 × 10⁻³ kg into grams.",
+    "answer": "5.6 g",
+    "grade": "GCSE",
+    "topic": "Standard Form",
+    "institution": "CIE",
+    "country": "DE"
+  },
+  {
+    "question": "Differentiate y = (3x² + 1)⁵ using the chain rule.",
+    "answer": "dy/dx = 5(3x² + 1)⁴ × 6x = 30x(3x² + 1)⁴",
+    "grade": "A-Level",
+    "topic": "Differentiation",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Use integration by substitution to find ∫ 2x(x² + 1)³ dx.",
+    "answer": "(x² + 1)⁴ / 4 + C",
+    "grade": "A-Level",
+    "topic": "Integration",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Prove by contradiction that √2 is irrational.",
+    "answer": "Assume √2 = p/q in lowest terms. Then 2 = p²/q², so p² = 2q², meaning p² is even, so p is even. Write p = 2k; then 4k² = 2q², so q² = 2k², meaning q is also even. This contradicts p/q being in lowest terms. Therefore √2 is irrational.",
+    "grade": "A-Level",
+    "topic": "Proof",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "A curve is defined parametrically by x = t² and y = 2t. Find dy/dx in terms of t.",
+    "answer": "dy/dx = (dy/dt) / (dx/dt) = 2 / (2t) = 1/t",
+    "grade": "A-Level",
+    "topic": "Parametric Equations",
+    "institution": "CIE",
+    "country": "SG"
+  },
+  {
+    "question": "Given that z = 3 + 4i, find |z| and the argument of z.",
+    "answer": "|z| = 5; arg(z) = arctan(4/3) ≈ 0.927 radians (≈ 53.1°)",
+    "grade": "A-Level",
+    "topic": "Complex Numbers",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "Given the matrix A = [[2, 1], [5, 3]], find A⁻¹.",
+    "answer": "det(A) = 2×3 - 1×5 = 1. A⁻¹ = [[3, -1], [-5, 2]]",
+    "grade": "A-Level",
+    "topic": "Matrices",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Express (3x + 1) / [(x + 1)(x - 2)] in partial fractions.",
+    "answer": "2/(x + 1) + 1/(x - 2)",
+    "grade": "A-Level",
+    "topic": "Partial Fractions",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "In a hypothesis test, a coin is flipped 20 times and lands heads 15 times. Test at the 5% significance level whether the coin is biased towards heads.",
+    "answer": "H₀: p = 0.5, H₁: p > 0.5. Under H₀, X ~ B(20, 0.5). P(X ≥ 15) ≈ 0.0207 < 0.05. Reject H₀; there is sufficient evidence at the 5% level that the coin is biased towards heads.",
+    "grade": "A-Level",
+    "topic": "Hypothesis Testing",
+    "institution": "AQA",
+    "country": "GB"
+  },
+  {
+    "question": "A force of 12 N acts on a 3 kg object. Calculate the acceleration and the distance travelled from rest in 4 seconds.",
+    "answer": "a = F/m = 12/3 = 4 m/s². s = ½at² = ½ × 4 × 16 = 32 m.",
+    "grade": "A-Level",
+    "topic": "Mechanics",
+    "institution": "Edexcel",
+    "country": "GB"
+  },
+  {
+    "question": "Find the first three non-zero terms of the Maclaurin series for eˣ.",
+    "answer": "eˣ = 1 + x + x²/2! + ... = 1 + x + x²/2",
+    "grade": "A-Level",
+    "topic": "Series Expansions",
+    "institution": "CIE",
+    "country": "GB"
+  },
+  {
+    "question": "Solve the second-order differential equation d²y/dx² - 5(dy/dx) + 6y = 0.",
+    "answer": "Auxiliary equation: m² - 5m + 6 = 0 → (m - 2)(m - 3) = 0, so m = 2 or m = 3. General solution: y = Ae^(2x) + Be^(3x)",
+    "grade": "A-Level",
+    "topic": "Differential Equations",
+    "institution": "OCR",
+    "country": "GB"
+  },
+  {
+    "question": "Convert the Cartesian equation x² + y² = 9 to polar form.",
+    "answer": "r = 3",
+    "grade": "A-Level",
+    "topic": "Polar Coordinates",
+    "institution": "CIE",
+    "country": "SG"
+  }
+]
